@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# IDEs and editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# User-uploaded files (keep the directory itself tracked via .gitkeep)
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+
+# Databento tick cache (re-downloadable, but costs credits - see backend/app/tick_store.py)
+backend/app/tick_cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# pytest / mypy caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Backup files
+*.bak
+*.bak-*
+*.backup
+
+# Frontend (Node.js/React/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/*.local
+frontend/certs/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/pnpm-debug.log*
+
+# Claude Code session artifacts
+.claude/

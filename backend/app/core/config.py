@@ -1,0 +1,11 @@
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+
+    frontend_origin: str = "http://localhost:5173"
+    api_prefix: str = "/api_azutrading"
+
+
+settings = Settings()
